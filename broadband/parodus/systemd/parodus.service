@@ -18,7 +18,8 @@
 ##########################################################################
 [Unit]
 Description=Parodus
-After=utopia.service RdkWanManager.service PsmSsp.service CcspPandMSsp.service ccspwifiagent.service CcspLMLite.service
+After=utopia.service RdkWanManager.service PsmSsp.service CcspPandMSsp.service CcspLMLite.service
+Requires=utopia.service RdkWanManager.service
 
 [Service]
 ExecStart=/bin/sh -c '/lib/rdk/parodus_start.sh;'
