@@ -57,7 +57,7 @@ else
   BootTime=`$GET Device.DeviceInfo.X_RDKCENTRAL-COM_BootTime | grep value| tr -s ' ' |cut -f5 -d" "`
   MaxPingWaitTimeInSec=180;
   DeviceNetworkInterface="erouter0";
-  ServerURL=http://52.88.248.43:8080;
+  ServerURL=`grep SERVERURL /etc/device.properties | cut -d'=' -f2`
   BackOffMax=9;
   PARODUS_URL=tcp://127.0.0.1:6666;
   SSL_CERT_PATH=/etc/ssl/certs/ca-certificates.crt
